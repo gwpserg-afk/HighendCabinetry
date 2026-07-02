@@ -21,6 +21,7 @@ export default {
       fontFamily: {
         display: ['"Fraunces"', "Georgia", "serif"],
         sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
+        hand: ['"Caveat"', "cursive"],
       },
       boxShadow: {
         card: "0 6px 30px -12px rgb(33 22 16 / 0.35)",

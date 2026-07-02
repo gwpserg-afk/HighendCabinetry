@@ -206,18 +206,19 @@ function About() {
           </div>
         </div>
         <div>
-          <p className="text-brass-dark font-bold uppercase tracking-[0.22em] text-xs mb-3">The Craftsman</p>
-          <h2 className="text-4xl md:text-5xl text-ink">Old-world craftsmanship, built for your home.</h2>
-          <div className="mt-6 space-y-4 text-ink/70 text-lg leading-relaxed">
-            <p>Highend Custom Cabinetry is built on a simple idea: cabinets should be made by hand, made to fit, and made to last for generations — not shipped in a flat box.</p>
-            <p>Every project starts with a conversation and a set of measurements. We design it with you, build it in our Rochester shop from solid hardwoods, and install it ourselves — so the finish you see is the finish we stand behind.</p>
+          <p className="text-brass-dark font-bold uppercase tracking-[0.22em] text-xs mb-3">Meet the Craftsman</p>
+          <h2 className="text-4xl md:text-5xl text-ink">It's my hands on every piece.</h2>
+          <div className="mt-6 space-y-4 text-ink/75 text-lg leading-relaxed">
+            <p>I've spent my life working with wood. To me, cabinets aren't something you order off a shelf — they're something you'll open every single day for the next thirty years. So I build every one by hand, from solid hardwood, made to fit your home exactly.</p>
+            <p>When you call, you talk to me — not a salesperson. I'll come measure, we'll design it together, and I'll build and install it myself. That's how I've earned 49 five-star reviews here in Rochester: one handshake, one kitchen at a time.</p>
           </div>
+          <p className="font-hand text-4xl text-brass-dark mt-6 leading-none">— made by hand, made to last.</p>
           <ul className="mt-7 grid sm:grid-cols-2 gap-3">
-            {["Solid hardwood construction", "Made to measure — no fillers", "Designed with you, one-on-one", "Delivered & installed by us"].map((x) => (
+            {["Solid hardwood construction", "Made to measure — no fillers", "You work directly with me", "Delivered & installed by me"].map((x) => (
               <li key={x} className="flex items-center gap-3 font-semibold text-ink"><CheckCircle2 className="w-5 h-5 text-brass shrink-0" /> {x}</li>
             ))}
           </ul>
-          <a href="#contact" className="mt-8 inline-flex items-center gap-2 bg-espresso hover:bg-walnut text-cream font-bold px-7 py-4 rounded-xl transition-colors">Talk to the craftsman <ArrowRight className="w-5 h-5" /></a>
+          <a href="#contact" className="mt-8 inline-flex items-center gap-2 bg-espresso hover:bg-walnut text-cream font-bold px-7 py-4 rounded-xl transition-colors">Talk to me directly <ArrowRight className="w-5 h-5" /></a>
         </div>
       </div>
     </section>
@@ -227,9 +228,9 @@ function About() {
 /* ---------------- Process ---------------- */
 function Process() {
   const steps = [
-    { icon: Ruler, t: "1. Design & Measure", d: "We sit down with you, take exact measurements, and design cabinetry around your space and style." },
-    { icon: Hammer, t: "2. Handcrafted Build", d: "Your cabinets are built by hand in our Rochester shop from solid hardwoods — made to order." },
-    { icon: Truck, t: "3. Delivery & Install", d: "We deliver and install everything ourselves, so it fits perfectly and looks flawless." },
+    { icon: Ruler, t: "1. Design & Measure", d: "I sit down with you, take exact measurements, and design cabinetry around your space and how you live." },
+    { icon: Hammer, t: "2. Handcrafted Build", d: "I build your cabinets by hand in my Rochester shop from solid hardwoods — made to order, just for you." },
+    { icon: Truck, t: "3. Delivery & Install", d: "I deliver and install everything myself, so it fits perfectly and the finish is flawless." },
   ];
   return (
     <section className="section bg-parchment/50 grain scroll-mt-20">
@@ -325,7 +326,8 @@ function Contact() {
         <div>
           <p className="text-brass-soft font-bold uppercase tracking-[0.22em] text-xs mb-3">Get In Touch</p>
           <h2 className="text-4xl md:text-5xl text-cream">Let's build something that lasts.</h2>
-          <p className="mt-5 text-cream/75 text-lg">Tell us about your space and we'll help you design cabinetry that's made to fit. Free quotes, honest advice, real craftsmanship.</p>
+          <p className="font-hand text-3xl text-brass-soft mt-3 leading-none">you'll always talk to me — never a call center.</p>
+          <p className="mt-5 text-cream/75 text-lg">Tell me about your space and I'll help you design cabinetry that's made to fit. Free quotes, honest advice, real craftsmanship — every time.</p>
           <div className="mt-8 space-y-3">
             <a href={PHONE_HREF} className="flex items-center gap-4 bg-cream/5 rounded-2xl p-5 border border-brass/20 hover:border-brass/50 transition">
               <span className="grid place-items-center w-12 h-12 rounded-xl bg-brass/20 text-brass-soft"><Phone className="w-5 h-5" /></span>
