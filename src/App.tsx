@@ -35,8 +35,8 @@ function Header() {
   const nav = [["Work", "#work"], ["Services", "#services"], ["About", "#about"], ["Reviews", "#reviews"], ["Contact", "#contact"]];
   return (
     <header className="sticky top-0 z-50 bg-espresso/95 backdrop-blur-md border-b border-brass/20">
-      <div className="container-x flex items-center justify-between h-[78px]">
-        <a href="#top"><Logo h="h-12" /></a>
+      <div className="container-x flex items-center justify-between h-[104px]">
+        <a href="#top"><Logo h="h-20" /></a>
         <nav className="hidden lg:flex items-center gap-8">
           {nav.map(([l, h]) => (
             <a key={h} href={h} className="text-sm font-semibold text-cream/75 hover:text-brass-soft transition-colors">{l}</a>
