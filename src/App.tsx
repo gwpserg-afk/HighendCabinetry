@@ -64,8 +64,8 @@ function Header() {
 function Hero() {
   return (
     <section id="top" className="relative min-h-[92vh] flex items-center text-cream overflow-hidden">
-      <img src="/img/hero-wood.jpg" alt="Handcrafted wood cabinetry" className="absolute inset-0 w-full h-full object-cover" />
-      <div className="absolute inset-0 bg-gradient-to-br from-espresso/95 via-espresso/85 to-walnut/70" />
+      <img src="/img/k-island.jpg" alt="Custom kitchen with marble island by Eddie" className="absolute inset-0 w-full h-full object-cover" />
+      <div className="absolute inset-0 bg-gradient-to-br from-espresso/95 via-espresso/88 to-walnut/75" />
       <div className="container-x relative py-24">
         <div className="max-w-2xl">
           <div className="inline-flex items-center gap-2 bg-cream/10 border border-brass/40 rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wider backdrop-blur">
@@ -121,11 +121,11 @@ function TrustBar() {
 /* ---------------- Services ---------------- */
 const SERVICES = [
   { icon: ChefHat, t: "Custom Kitchen Cabinets", d: "Fully custom kitchens designed around your space, style, and how you cook — every inch made to fit.", big: true },
+  { icon: PanelsTopLeft, t: "Refacing & Refinishing", d: "Love your layout? I build new doors & drawer fronts, add soft-close, and refinish to look brand new." },
   { icon: Bath, t: "Bathroom Vanities", d: "Beautiful, moisture-tough vanities sized perfectly to your bathroom." },
-  { icon: PanelsTopLeft, t: "Built-Ins & Bookcases", d: "Custom built-ins, libraries, and feature walls that fit like they were always there." },
-  { icon: DoorClosed, t: "Closets & Storage", d: "Walk-in closets and storage systems that make the most of every space." },
-  { icon: Tv, t: "Entertainment Centers", d: "Media walls and cabinetry built around your room and your gear." },
-  { icon: Building2, t: "Commercial Cabinetry", d: "Reception desks, offices, and retail millwork built to last." },
+  { icon: Tv, t: "Custom Bars & Built-Ins", d: "Home bars, libraries, and feature walls that fit like they were always there." },
+  { icon: DoorClosed, t: "Islands & Countertops", d: "Custom islands and countertops built to fit and finished to last." },
+  { icon: Building2, t: "Closets & Storage", d: "Walk-in closets and storage that make the most of every space." },
 ];
 function Services() {
   return (
@@ -138,7 +138,7 @@ function Services() {
         </div>
         <div className="grid lg:grid-cols-3 gap-5">
           <div className="relative lg:row-span-2 rounded-3xl overflow-hidden shadow-lift min-h-[360px] group">
-            <img src="/img/cab-1.jpg" alt="Custom walnut kitchen cabinets" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <img src="/img/k-subway.jpg" alt="Custom white kitchen by Eddie" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
             <div className="absolute inset-0 bg-gradient-to-t from-espresso via-espresso/70 to-espresso/10" />
             <div className="relative h-full flex flex-col justify-end p-8 text-cream">
               <span className="inline-flex self-start items-center gap-1.5 bg-brass text-espresso text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3">Most Requested</span>
@@ -164,12 +164,15 @@ function Services() {
 /* ---------------- Gallery ---------------- */
 function Gallery() {
   const shots = [
-    { src: "/img/cab-2.jpg", t: "Oak Raised-Panel Kitchen" },
-    { src: "/img/cab-3.jpg", t: "Espresso Glass-Front Cabinets" },
-    { src: "/img/cab-4.jpg", t: "Custom Dresser & Drawers" },
-    { src: "/img/cab-5.jpg", t: "Walnut Built-In" },
-    { src: "/img/cab-6.jpg", t: "Light Oak Shaker" },
-    { src: "/img/cab-1.jpg", t: "Handcrafted Walnut Doors" },
+    { src: "/img/k-subway.jpg", t: "Modern White Kitchen" },
+    { src: "/img/k-island.jpg", t: "Marble Island Kitchen" },
+    { src: "/img/vanity.jpg", t: "Custom Double Vanity" },
+    { src: "/img/wood.jpg", t: "Solid Oak Refinish" },
+    { src: "/img/dresser.jpg", t: "Custom Dresser Build" },
+    { src: "/img/shelves.jpg", t: "Floating Walnut Shelves" },
+    { src: "/img/k-white.jpg", t: "Refaced Kitchen" },
+    { src: "/img/blue-build.jpg", t: "Navy Custom Cabinets" },
+    { src: "/img/k-dark.jpg", t: "Two-Tone Kitchen" },
   ];
   return (
     <section id="work" className="section bg-walnut text-cream scroll-mt-20">
@@ -199,7 +202,7 @@ function About() {
     <section id="about" className="section scroll-mt-20">
       <div className="container-x grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
         <div className="relative">
-          <img src="/img/cab-5.jpg" alt="Master cabinetmaker's work" className="rounded-3xl shadow-lift w-full object-cover aspect-[4/5] max-h-[560px]" />
+          <img src="/img/eddie.jpg" alt="Eddie, master cabinetmaker in Rochester, NY" className="rounded-3xl shadow-lift w-full object-cover aspect-[4/5] max-h-[560px]" />
           <div className="absolute -bottom-5 right-4 sm:right-8 bg-espresso text-cream rounded-2xl shadow-lift px-6 py-4 border border-brass/30">
             <div className="font-display text-3xl font-semibold text-brass-soft">5.0★</div>
             <div className="text-[12px] text-cream/70">49 happy homeowners</div>
@@ -207,7 +210,7 @@ function About() {
         </div>
         <div>
           <p className="text-brass-dark font-bold uppercase tracking-[0.22em] text-xs mb-3">Meet the Craftsman</p>
-          <h2 className="text-4xl md:text-5xl text-ink">It's my hands on every piece.</h2>
+          <h2 className="text-4xl md:text-5xl text-ink">Hi — I'm Eddie.</h2>
           <div className="mt-6 space-y-4 text-ink/75 text-lg leading-relaxed">
             <p>I've spent my life working with wood. To me, cabinets aren't something you order off a shelf — they're something you'll open every single day for the next thirty years. So I build every one by hand, from solid hardwood, made to fit your home exactly.</p>
             <p>When you call, you talk to me — not a salesperson. I'll come measure, we'll design it together, and I'll build and install it myself. That's how I've earned 49 five-star reviews here in Rochester: one handshake, one kitchen at a time.</p>
@@ -256,10 +259,12 @@ function Process() {
 /* ---------------- Reviews ---------------- */
 function Reviews() {
   const reviews = [
-    { n: "Jim R.", t: "The craftsmanship is second to none. Our kitchen cabinets are solid, beautiful, and fit perfectly. You can tell these are built by hand." },
-    { n: "Susan M.", t: "From design to install, a true professional. He listened to exactly what we wanted and delivered better than we imagined." },
-    { n: "David & Karen", t: "We had built-ins done for our living room and they look like they came with the house. Worth every penny." },
-    { n: "Anthony P.", t: "Honest, on time, and incredibly skilled. Best cabinet maker in Rochester, hands down." },
+    { n: "David Cocina", t: "Eddie is a true craftsman. You don't see many out there with the skills, craftsmanship and work ethic you'll find in Eddie. The end result is stunning — my wife is overjoyed! By the end of the job I'm privileged to call him my friend." },
+    { n: "Michael Sirianni", t: "Eddie was a godsend. Not only did he finish on time but he was meticulous with his work and kept me in the loop every step of the way. Wonderful man. Thank you Eddie!" },
+    { n: "Debora Smith", t: "I needed custom upper cabinets and the lowers refaced to match — Eddie does BOTH! A pleasure to work with. I could not be happier with how my kitchen looks. He takes a lot of pride in his work and it shows." },
+    { n: "Shaun Ernewein", t: "Eddie built a magnificent bar for my wife and me. He took my vision and made it a reality — and then some! Very helpful guiding me through every meticulous detail." },
+    { n: "Cy", t: "Eddie transformed our dated kitchen into a beautiful one. I knew from the start he was our guy — he came right over, evaluated everything, and gave us ideas on how to fix it. Prices were great too." },
+    { n: "Artheria Ameduri", t: "Professional, on time, and magnificent quality of work. My refrigerator panels are beautiful and I'll definitely be hiring him again. Thank you Eddie for listening and achieving the look I wanted." },
   ];
   return (
     <section id="reviews" className="section scroll-mt-20">
