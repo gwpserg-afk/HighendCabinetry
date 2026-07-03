@@ -64,8 +64,8 @@ function Header() {
 function Hero() {
   return (
     <section id="top" className="relative min-h-[92vh] flex items-center text-cream overflow-hidden">
-      <img src="/img/k-island.jpg" alt="Custom kitchen with marble island by Eddie" className="absolute inset-0 w-full h-full object-cover" />
-      <div className="absolute inset-0 bg-gradient-to-br from-espresso/95 via-espresso/88 to-walnut/75" />
+      <img src="/img/k-subway.jpg" alt="Finished custom white kitchen by Eddie in Rochester, NY" className="absolute inset-0 w-full h-full object-cover" />
+      <div className="absolute inset-0 bg-gradient-to-br from-espresso/95 via-espresso/88 to-walnut/78" />
       <div className="container-x relative py-24">
         <div className="max-w-2xl">
           <div className="inline-flex items-center gap-2 bg-cream/10 border border-brass/40 rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-wider backdrop-blur">
@@ -138,7 +138,7 @@ function Services() {
         </div>
         <div className="grid lg:grid-cols-3 gap-5">
           <div className="relative lg:row-span-2 rounded-3xl overflow-hidden shadow-lift min-h-[360px] group">
-            <img src="/img/k-subway.jpg" alt="Custom white kitchen by Eddie" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <img src="/img/wood.jpg" alt="Refinished solid oak cabinetry by Eddie" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
             <div className="absolute inset-0 bg-gradient-to-t from-espresso via-espresso/70 to-espresso/10" />
             <div className="relative h-full flex flex-col justify-end p-8 text-cream">
               <span className="inline-flex self-start items-center gap-1.5 bg-brass text-espresso text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3">Most Requested</span>
@@ -165,14 +165,13 @@ function Services() {
 function Gallery() {
   const shots = [
     { src: "/img/k-subway.jpg", t: "Modern White Kitchen" },
-    { src: "/img/k-island.jpg", t: "Marble Island Kitchen" },
-    { src: "/img/vanity.jpg", t: "Custom Double Vanity" },
     { src: "/img/wood.jpg", t: "Solid Oak Refinish" },
-    { src: "/img/dresser.jpg", t: "Custom Dresser Build" },
+    { src: "/img/vanity.jpg", t: "Custom Double Vanity" },
     { src: "/img/shelves.jpg", t: "Floating Walnut Shelves" },
-    { src: "/img/k-white.jpg", t: "Refaced Kitchen" },
+    { src: "/img/dresser.jpg", t: "Custom Dresser Build" },
+    { src: "/img/k-white.jpg", t: "Refaced & Repainted Kitchen" },
+    { src: "/img/k-dark.jpg", t: "Cabinet Refinishing" },
     { src: "/img/blue-build.jpg", t: "Navy Custom Cabinets" },
-    { src: "/img/k-dark.jpg", t: "Two-Tone Kitchen" },
   ];
   return (
     <section id="work" className="section bg-walnut text-cream scroll-mt-20">
