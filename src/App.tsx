@@ -21,6 +21,10 @@ const GOOGLE = "https://www.google.com/search?q=Highend+Custom+Cabinetry+Rochest
 const MAP_SRC = "https://www.google.com/maps?q=439%20Central%20Ave%20Unit%20113%2C%20Rochester%2C%20NY%2014605&z=15&output=embed";
 const IG = "#", FB = "#", YT = "#";
 
+/* Formspree lead endpoint — create a form at formspree.io and paste its URL here.
+   Until then the form falls back to "call/text us" instead of faking a success. */
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/REPLACE_ME";
+
 /* ---------------- Logo ---------------- */
 // Gold logo — designed for dark backgrounds. On light surfaces pass `chip`.
 function Logo({ h = "h-11", chip = false }: { h?: string; chip?: boolean }) {
@@ -302,24 +306,51 @@ function Reviews() {
 
 /* ---------------- Contact ---------------- */
 function ContactForm() {
-  const [done, setDone] = useState(false);
-  if (done) return (
+  const [status, setStatus] = useState<"idle" | "sending" | "done" | "error">("idle");
+
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const form = e.currentTarget;
+    setStatus("sending");
+    try {
+      const res = await fetch(FORMSPREE_ENDPOINT, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { Accept: "application/json" },
+      });
+      if (res.ok) { setStatus("done"); form.reset(); }
+      else setStatus("error");
+    } catch {
+      setStatus("error");
+    }
+  }
+
+  if (status === "done") return (
     <div className="mt-6 rounded-xl bg-brass/15 border border-brass/40 p-8 text-center">
       <CheckCircle2 className="w-12 h-12 text-brass-dark mx-auto mb-3" />
       <div className="font-bold text-xl text-ink">Request sent!</div>
-      <p className="text-ink/60 mt-1">We'll reach out shortly to talk through your project.</p>
+      <p className="text-ink/60 mt-1">Thanks — I'll reach out shortly to talk through your project.</p>
     </div>
   );
+
   const field = "w-full rounded-lg bg-cream border border-ink/15 px-4 py-3 text-sm text-ink placeholder:text-ink/40 focus:outline-none focus:border-brass transition";
   return (
-    <form onSubmit={(e) => { e.preventDefault(); setDone(true); }} className="mt-6 space-y-3">
-      <input required placeholder="Name" className={field} />
-      <input required type="tel" placeholder="Phone" className={field} />
-      <input placeholder="Email (optional)" className={field} />
-      <textarea rows={3} placeholder="Tell us about your project — kitchen, vanity, built-ins…" className={field} />
-      <button type="submit" className="w-full inline-flex items-center justify-center gap-2 bg-brass hover:bg-brass-dark text-espresso font-bold px-6 py-3.5 rounded-lg transition-colors">
-        Request My Free Quote <ArrowRight className="w-4 h-4" />
+    <form onSubmit={handleSubmit} className="mt-6 space-y-3">
+      <input required name="name" placeholder="Name" className={field} />
+      <input required type="tel" name="phone" placeholder="Phone" className={field} />
+      <input type="email" name="email" placeholder="Email (optional)" className={field} />
+      <textarea rows={3} name="project" placeholder="Tell us about your project — kitchen, vanity, built-ins…" className={field} />
+      {/* honeypot — hidden from people, catches bots */}
+      <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
+      <input type="hidden" name="_subject" value="New quote request — Highend Custom Cabinetry" />
+      <button type="submit" disabled={status === "sending"} className="w-full inline-flex items-center justify-center gap-2 bg-brass hover:bg-brass-dark text-espresso font-bold px-6 py-3.5 rounded-lg transition-colors disabled:opacity-60">
+        {status === "sending" ? "Sending…" : <>Request My Free Quote <ArrowRight className="w-4 h-4" /></>}
       </button>
+      {status === "error" && (
+        <p className="text-center text-sm text-ink/70">
+          Couldn't send just now — please call or text <a href={PHONE_HREF} className="font-bold text-brass-dark underline">{PHONE}</a>.
+        </p>
+      )}
     </form>
   );
 }
