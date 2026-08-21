@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import {
   Phone, MapPin, Clock, Star, ArrowRight, Menu, X, CheckCircle2, Quote,
-  ChefHat, Bath, PanelsTopLeft, DoorClosed, Tv, Building2,
+  ChefHat, Bath, PanelsTopLeft, DoorClosed, Tv,
   Ruler, Hammer, Truck, Mail, Award, Leaf,
   LayoutDashboard, Users, DollarSign, TrendingUp, Percent, Lock, Eye, EyeOff, ArrowLeft, FileText, Wallet,
 } from "lucide-react";
@@ -129,19 +129,18 @@ const SERVICES = [
   { icon: Bath, t: "Bathroom Vanities", d: "Beautiful, moisture-tough vanities sized perfectly to your bathroom." },
   { icon: Tv, t: "Custom Bars & Built-Ins", d: "Home bars, libraries, and feature walls that fit like they were always there." },
   { icon: DoorClosed, t: "Islands & Countertops", d: "Custom islands and countertops built to fit and finished to last." },
-  { icon: Building2, t: "Closets & Storage", d: "Walk-in closets and storage that make the most of every space." },
 ];
 function Services() {
   return (
-    <section id="services" className="section grain scroll-mt-20">
+    <section id="services" className="py-14 md:py-28 grain scroll-mt-20">
       <div className="container-x">
-        <div className="text-center max-w-2xl mx-auto mb-14">
+        <div className="text-center max-w-2xl mx-auto mb-8 md:mb-14">
           <p className="text-brass-dark font-bold uppercase tracking-[0.22em] text-xs mb-3">What We Craft</p>
           <h2 className="text-4xl md:text-5xl text-ink">Made by hand, made to fit.</h2>
           <p className="mt-4 text-ink/60 text-lg">No stock boxes. Every piece is designed and built for your home — and only your home.</p>
         </div>
         <div className="grid lg:grid-cols-3 gap-5">
-          <div className="relative lg:row-span-2 rounded-3xl overflow-hidden shadow-lift min-h-[360px] group">
+          <div className="relative lg:row-span-2 rounded-3xl overflow-hidden shadow-lift min-h-[260px] md:min-h-[360px] group">
             <img src="/img/wood.jpg" alt="Refinished solid oak cabinetry by Eddie" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
             <div className="absolute inset-0 bg-gradient-to-t from-espresso via-espresso/70 to-espresso/10" />
             <div className="relative h-full flex flex-col justify-end p-8 text-cream">
@@ -153,9 +152,9 @@ function Services() {
             </div>
           </div>
           {SERVICES.filter((s) => !s.big).map((s) => (
-            <div key={s.t} className="group rounded-3xl bg-parchment/60 border border-ink/10 shadow-card hover:shadow-lift hover:-translate-y-1.5 transition-all duration-300 p-7">
-              <div className="w-12 h-12 rounded-xl grid place-items-center mb-4 bg-espresso text-brass group-hover:bg-brass group-hover:text-espresso transition-colors"><s.icon className="w-6 h-6" /></div>
-              <h3 className="font-display text-xl font-semibold text-ink mb-1.5">{s.t}</h3>
+            <div key={s.t} className="group rounded-3xl bg-parchment/60 border border-ink/10 shadow-card hover:shadow-lift hover:-translate-y-1.5 transition-all duration-300 p-5 md:p-7">
+              <div className="w-11 h-11 md:w-12 md:h-12 rounded-xl grid place-items-center mb-3 md:mb-4 bg-espresso text-brass group-hover:bg-brass group-hover:text-espresso transition-colors"><s.icon className="w-5 h-5 md:w-6 md:h-6" /></div>
+              <h3 className="font-display text-lg md:text-xl font-semibold text-ink mb-1.5">{s.t}</h3>
               <p className="text-sm text-ink/65 leading-relaxed">{s.d}</p>
             </div>
           ))}
@@ -176,11 +175,12 @@ function Gallery() {
     { src: "/img/k-white.jpg", t: "Refaced & Repainted Kitchen" },
     { src: "/img/k-dark.jpg", t: "Cabinet Refinishing" },
     { src: "/img/blue-build.jpg", t: "Navy Custom Cabinets" },
+    { src: "/img/fireplace.jpg", t: "Custom Fireplace Surround" },
   ];
   return (
-    <section id="work" className="section bg-walnut text-cream scroll-mt-20">
+    <section id="work" className="py-14 md:py-28 bg-walnut text-cream scroll-mt-20">
       <div className="container-x">
-        <div className="text-center max-w-2xl mx-auto mb-14">
+        <div className="text-center max-w-2xl mx-auto mb-8 md:mb-14">
           <p className="text-brass-soft font-bold uppercase tracking-[0.22em] text-xs mb-3">Our Work</p>
           <h2 className="text-4xl md:text-5xl text-cream">Craftsmanship you can see.</h2>
           <p className="mt-4 text-cream/60 text-lg">A look at the kind of cabinetry we build — every joint, every finish, done right.</p>
@@ -266,8 +266,6 @@ function Reviews() {
     { n: "Michael Sirianni", t: "Eddie was a godsend. Not only did he finish on time but he was meticulous with his work and kept me in the loop every step of the way. Wonderful man. Thank you Eddie!" },
     { n: "Debora Smith", t: "I needed custom upper cabinets and the lowers refaced to match — Eddie does BOTH! A pleasure to work with. I could not be happier with how my kitchen looks. He takes a lot of pride in his work and it shows." },
     { n: "Shaun Ernewein", t: "Eddie built a magnificent bar for my wife and me. He took my vision and made it a reality — and then some! Very helpful guiding me through every meticulous detail." },
-    { n: "Cy", t: "Eddie transformed our dated kitchen into a beautiful one. I knew from the start he was our guy — he came right over, evaluated everything, and gave us ideas on how to fix it. Prices were great too." },
-    { n: "Artheria Ameduri", t: "Professional, on time, and magnificent quality of work. My refrigerator panels are beautiful and I'll definitely be hiring him again. Thank you Eddie for listening and achieving the look I wanted." },
   ];
   return (
     <section id="reviews" className="section scroll-mt-20">
