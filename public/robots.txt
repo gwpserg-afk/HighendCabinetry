@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://highend-custom-cabinetry.vercel.app/sitemap.xml

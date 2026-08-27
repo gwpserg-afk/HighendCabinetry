@@ -172,7 +172,7 @@ function Gallery() {
     { src: "/img/vanity.jpg", t: "Custom Double Vanity" },
     { src: "/img/shelves.jpg", t: "Floating Walnut Shelves" },
     { src: "/img/dresser.jpg", t: "Custom Dresser Build" },
-    { src: "/img/k-white.jpg", t: "Refaced & Repainted Kitchen" },
+    { src: "/img/laundry.jpg", t: "Butcher-Block Laundry Room" },
     { src: "/img/k-dark.jpg", t: "Cabinet Refinishing" },
     { src: "/img/blue-build.jpg", t: "Navy Custom Cabinets" },
     { src: "/img/fireplace.jpg", t: "Custom Fireplace Surround" },
