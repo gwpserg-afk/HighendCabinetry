@@ -148,7 +148,7 @@ function Services() {
               <div className="w-12 h-12 rounded-xl bg-cream/15 backdrop-blur grid place-items-center mb-3"><ChefHat className="w-6 h-6" /></div>
               <h3 className="font-display text-3xl font-semibold">Custom Kitchens</h3>
               <p className="text-cream/80 mt-2 max-w-sm">Fully custom cabinetry designed around your space and style — built and installed to perfection.</p>
-              <a href="#contact" className="mt-5 inline-flex items-center gap-2 bg-cream text-espresso font-bold px-5 py-3 rounded-xl w-fit hover:bg-brass transition-colors">Start your kitchen <ArrowRight className="w-4 h-4" /></a>
+              <a href="#contact" className="mt-5 inline-flex items-center gap-2 bg-cream text-espresso font-bold px-5 py-3 rounded-xl w-fit hover:bg-brass transition-colors">Start your project <ArrowRight className="w-4 h-4" /></a>
             </div>
           </div>
           {SERVICES.filter((s) => !s.big).map((s) => (
@@ -168,16 +168,13 @@ function Services() {
 function Gallery() {
   const shots = [
     { src: "/img/k-subway.jpg", t: "Modern White Kitchen" },
-    { src: "/img/wood.jpg", t: "Solid Oak Refinish" },
     { src: "/img/vanity.jpg", t: "Custom Double Vanity" },
     { src: "/img/kitchen-green.jpg", t: "Two-Tone Shaker Kitchen" },
     { src: "/img/shelves.jpg", t: "Floating Walnut Shelves" },
     { src: "/img/dresser.jpg", t: "Custom Dresser Build" },
     { src: "/img/laundry.jpg", t: "Butcher-Block Laundry Room" },
     { src: "/img/k-dark.jpg", t: "Cabinet Refinishing" },
-    { src: "/img/kitchen-build-1.jpg", t: "Custom Kitchen Build" },
     { src: "/img/laundry-2.jpg", t: "Laundry Room Cabinets" },
-    { src: "/img/kitchen-build-2.jpg", t: "New Cabinet Install" },
     { src: "/img/blue-build.jpg", t: "Navy Custom Cabinets" },
     { src: "/img/fireplace.jpg", t: "Custom Fireplace Surround" },
   ];
