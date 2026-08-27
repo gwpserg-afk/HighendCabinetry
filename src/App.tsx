@@ -170,10 +170,14 @@ function Gallery() {
     { src: "/img/k-subway.jpg", t: "Modern White Kitchen" },
     { src: "/img/wood.jpg", t: "Solid Oak Refinish" },
     { src: "/img/vanity.jpg", t: "Custom Double Vanity" },
+    { src: "/img/kitchen-green.jpg", t: "Two-Tone Shaker Kitchen" },
     { src: "/img/shelves.jpg", t: "Floating Walnut Shelves" },
     { src: "/img/dresser.jpg", t: "Custom Dresser Build" },
     { src: "/img/laundry.jpg", t: "Butcher-Block Laundry Room" },
     { src: "/img/k-dark.jpg", t: "Cabinet Refinishing" },
+    { src: "/img/kitchen-build-1.jpg", t: "Custom Kitchen Build" },
+    { src: "/img/laundry-2.jpg", t: "Laundry Room Cabinets" },
+    { src: "/img/kitchen-build-2.jpg", t: "New Cabinet Install" },
     { src: "/img/blue-build.jpg", t: "Navy Custom Cabinets" },
     { src: "/img/fireplace.jpg", t: "Custom Fireplace Surround" },
   ];
@@ -193,6 +197,19 @@ function Gallery() {
               <span className="absolute bottom-4 left-4 font-display text-lg font-medium">{p.t}</span>
             </div>
           ))}
+          {/* Featured shop-walkthrough video — spans two columns on desktop to keep the grid even */}
+          <div className="relative overflow-hidden rounded-2xl shadow-lift border border-brass/20 sm:col-span-2 lg:col-span-2">
+            <video
+              className="w-full h-64 object-cover bg-espresso"
+              src="/img/tour.mp4"
+              poster="/img/tour-poster.jpg"
+              controls
+              preload="none"
+              playsInline
+            />
+            <span className="absolute top-4 left-4 inline-flex items-center gap-1.5 bg-brass text-espresso text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full pointer-events-none">▶ Video</span>
+            <span className="absolute top-4 right-4 font-display text-lg font-medium pointer-events-none drop-shadow">In the Workshop</span>
+          </div>
         </div>
       </div>
     </section>
